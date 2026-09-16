@@ -8,7 +8,7 @@
   "nvim-lspconfig": { "branch": "master", "commit": "9bafffaeaae363c5211080e06e04ed5b422fd5ad" },
   "nvim-notify": { "branch": "master", "commit": "8701bece920b38ea289b457f902e2ad184131a5d" },
   "nvim-tree.lua": { "branch": "master", "commit": "63b7330372413763319678e97cd8fba525d64994" },
-  "nvim-treesitter": { "branch": "main", "commit": "5cd21b87616e532f40c0dea11ec35b42e3301d17" },
+  "nvim-treesitter": { "branch": "main", "commit": "a7250f678e38943f12cd72c6d962ad564626c0aa" },
   "nvim-treesitter-textobjects": { "branch": "main", "commit": "5c7b0263797dfd1bd6202f2b219f3b53a80b2187" },
   "nvim-web-devicons": { "branch": "master", "commit": "ff24e6b2dca4468aceb55418aa6938273dadb8eb" },
   "plenary.nvim": { "branch": "master", "commit": "74b06c6c75e4eeb3108ec01852001636d85a932b" },
