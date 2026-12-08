@@ -81,6 +81,12 @@ function M.setup()
   vim.lsp.config('yamlls', {
     settings = {
       yaml = {
+        yaml = {
+          kubernetesCRDStore = {
+            enable = true,
+            url = 'https://raw.githubusercontent.com/datreeio/CRDs-catalog/main',
+          },
+        },
         schemas = {
           ['https://json.schemastore.org/github-workflow.json'] = '/.github/workflows/*',
           kubernetes = {
@@ -89,6 +95,7 @@ function M.setup()
             '/*namespace.yaml',
             '/*storage.yaml',
             'kubectl-edit-*.yaml',
+            'infra/*.yaml',
           },
         },
         format = {
