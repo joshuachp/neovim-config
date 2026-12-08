@@ -15,6 +15,7 @@ function M.setup()
     'markdown_inline',
     'rust',
     'vim',
+    'yaml',
   })
 
   vim.api.nvim_create_autocmd('FileType', {
