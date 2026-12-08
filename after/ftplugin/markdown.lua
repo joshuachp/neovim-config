@@ -1,4 +1,4 @@
-vim.opt_local.formatprg = 'dprint fmt --stdin ' .. vim.fn.expand('%')
+vim.opt_local.formatprg = 'dprint fmt --log-level=error --stdin ' .. vim.fn.expand('%')
 
 --- Markdown ftplugin
 vim.opt_local.tabstop = 2
