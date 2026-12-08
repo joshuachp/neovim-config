@@ -6,7 +6,16 @@ function M.setup()
   local nvim_treesitter = require('nvim-treesitter')
 
   nvim_treesitter.setup()
-  nvim_treesitter.install('stable')
+  nvim_treesitter.install({
+    'stable',
+    'comment',
+    'html',
+    'lua',
+    'markdown',
+    'markdown_inline',
+    'rust',
+    'vim',
+  })
 
   vim.api.nvim_create_autocmd('FileType', {
     pattern = nvim_treesitter.get_installed(),
