@@ -1,1 +1,1 @@
-vim.opt_local.formatprg = 'sqlfluff -r -'
+vim.opt_local.formatprg = 'sqlfluff fix -'
