@@ -8,12 +8,22 @@ function M.setup()
   nvim_treesitter.setup()
   nvim_treesitter.install({
     'stable',
+    'bash',
+    'c',
+    'c_sharp',
     'comment',
+    'cpp',
     'html',
+    'java',
+    'javadoc',
+    'javascript',
+    'json',
     'lua',
     'markdown',
     'markdown_inline',
     'rust',
+    'typescript',
+    'udev',
     'vim',
     'yaml',
   })
